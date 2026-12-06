@@ -1,4 +1,4 @@
-# Zorvex AI Assistant
+# AI Assistant
 
 A command-line LLM agent written in Python **without any agent framework**. It runs against a local
 [Ollama](https://ollama.com) model through Ollama's OpenAI-compatible API and demonstrates the building blocks
